@@ -1,0 +1,881 @@
+{
+  "files": [
+    {
+      "path": "pollux/__init__.py",
+      "bytes": 776,
+      "matches_historical_binding": true,
+      "historical_sha256": "f6cd0870e3faf19d855caf4ab780332b4257407d3bb744f930426fe0617a6f09",
+      "sha256": "f6cd0870e3faf19d855caf4ab780332b4257407d3bb744f930426fe0617a6f09"
+    },
+    {
+      "path": "pollux/data.py",
+      "bytes": 8459,
+      "matches_historical_binding": true,
+      "historical_sha256": "825801223e7d5e72a245b594e723dab9a7224adeb23a2cd3ee5854414fbcf341",
+      "sha256": "825801223e7d5e72a245b594e723dab9a7224adeb23a2cd3ee5854414fbcf341"
+    },
+    {
+      "path": "pollux/offline.py",
+      "bytes": 8098,
+      "matches_historical_binding": true,
+      "historical_sha256": "49782a8168b4e5ae4a21e3f5f4bb835068fce9b31e38c52fc55efc99a50424d7",
+      "sha256": "49782a8168b4e5ae4a21e3f5f4bb835068fce9b31e38c52fc55efc99a50424d7"
+    },
+    {
+      "path": "pollux/phase4/__init__.py",
+      "bytes": 1818,
+      "matches_historical_binding": true,
+      "historical_sha256": "a31a6c49f4f91d846a3346521c48a0170c4a09d2a14f91250bf494fb581e6136",
+      "sha256": "a31a6c49f4f91d846a3346521c48a0170c4a09d2a14f91250bf494fb581e6136"
+    },
+    {
+      "path": "pollux/phase4/metrics.py",
+      "bytes": 9992,
+      "matches_historical_binding": true,
+      "historical_sha256": "964caddcfec095ae5e5bc330e4a1477f588ec435c8bd502f95d52a1ec4aa9d95",
+      "sha256": "964caddcfec095ae5e5bc330e4a1477f588ec435c8bd502f95d52a1ec4aa9d95"
+    },
+    {
+      "path": "pollux/quality_recovery/__init__.py",
+      "bytes": 2669,
+      "matches_historical_binding": true,
+      "historical_sha256": "dc9ef419d2f50521dfb150193a87c89b75bc03df6e072744437ada7a71a367c5",
+      "sha256": "dc9ef419d2f50521dfb150193a87c89b75bc03df6e072744437ada7a71a367c5"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/__init__.py",
+      "bytes": 611,
+      "matches_historical_binding": true,
+      "historical_sha256": "8631be231e383f0ffa8061ce876d5362b3199f7c32081aca018da7ff3275ef39",
+      "sha256": "8631be231e383f0ffa8061ce876d5362b3199f7c32081aca018da7ff3275ef39"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/attention.py",
+      "bytes": 2220,
+      "matches_historical_binding": true,
+      "historical_sha256": "4ede8cfd8765918b7c0ff1f2ec677c7426d4cf933c3c81ce49febfa562a2392f",
+      "sha256": "4ede8cfd8765918b7c0ff1f2ec677c7426d4cf933c3c81ce49febfa562a2392f"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/contract.py",
+      "bytes": 6885,
+      "matches_historical_binding": true,
+      "historical_sha256": "7f5fc1e4bf3297aece67265fd46fd27c336382fd6a765f0f5c9ed9dfde584d31",
+      "sha256": "7f5fc1e4bf3297aece67265fd46fd27c336382fd6a765f0f5c9ed9dfde584d31"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/data.py",
+      "bytes": 12255,
+      "matches_historical_binding": true,
+      "historical_sha256": "1359b0cc514f2e4413dc2c16ddccf6212a1296fc46ac18c6f238ae7224b42948",
+      "sha256": "1359b0cc514f2e4413dc2c16ddccf6212a1296fc46ac18c6f238ae7224b42948"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/delivery.py",
+      "bytes": 8434,
+      "matches_historical_binding": true,
+      "historical_sha256": "c27c68945f90ddf16f320cd085181e6b714db60aad80cabe1f3def51d1fae8f8",
+      "sha256": "c27c68945f90ddf16f320cd085181e6b714db60aad80cabe1f3def51d1fae8f8"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/evaluation.py",
+      "bytes": 18451,
+      "matches_historical_binding": true,
+      "historical_sha256": "996b9166982e440a60a0f39a5bbb9aed5299a512557b5e02ea921b99aa9f57d2",
+      "sha256": "996b9166982e440a60a0f39a5bbb9aed5299a512557b5e02ea921b99aa9f57d2"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/generation.py",
+      "bytes": 7682,
+      "matches_historical_binding": true,
+      "historical_sha256": "18233daf67a03adb54cef4e8b222189c9d5803a84242e798b51e4aad8af1fd83",
+      "sha256": "18233daf67a03adb54cef4e8b222189c9d5803a84242e798b51e4aad8af1fd83"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/handoff.py",
+      "bytes": 32179,
+      "matches_historical_binding": true,
+      "historical_sha256": "060b895e69f0b343dca1b7903182cfd451d713bc5d6e3a020cafaa33c6614f35",
+      "sha256": "060b895e69f0b343dca1b7903182cfd451d713bc5d6e3a020cafaa33c6614f35"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/io_guard.py",
+      "bytes": 3075,
+      "matches_historical_binding": true,
+      "historical_sha256": "7800cf41d8143c9e53be8b4e904ae4c425a92863cb5567120d06e77371ef6e47",
+      "sha256": "7800cf41d8143c9e53be8b4e904ae4c425a92863cb5567120d06e77371ef6e47"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/notebook.py",
+      "bytes": 9421,
+      "matches_historical_binding": true,
+      "historical_sha256": "032a2fcdca958ab3293c1b8c5dec1f9cfdb106fbdf62f7e9d183abbb391dd2b1",
+      "sha256": "032a2fcdca958ab3293c1b8c5dec1f9cfdb106fbdf62f7e9d183abbb391dd2b1"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/progress.py",
+      "bytes": 4260,
+      "matches_historical_binding": true,
+      "historical_sha256": "ac8b69ad2401973dbc21cbddb2a5292c16a4ed68aa8df0d871aba09b6ee62d53",
+      "sha256": "ac8b69ad2401973dbc21cbddb2a5292c16a4ed68aa8df0d871aba09b6ee62d53"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/runtime.py",
+      "bytes": 4163,
+      "matches_historical_binding": true,
+      "historical_sha256": "a9a7c5bce47f928eee38844577fc3e247369283a8dfc5a816553ea7754495dae",
+      "sha256": "a9a7c5bce47f928eee38844577fc3e247369283a8dfc5a816553ea7754495dae"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/training.py",
+      "bytes": 9232,
+      "matches_historical_binding": true,
+      "historical_sha256": "c5fa66140641d5f30fbe1782ac8d3f9ebd0e93622c3828597ade5cfcfdbc138c",
+      "sha256": "c5fa66140641d5f30fbe1782ac8d3f9ebd0e93622c3828597ade5cfcfdbc138c"
+    },
+    {
+      "path": "pollux/quality_recovery/c3/verification.py",
+      "bytes": 23856,
+      "matches_historical_binding": true,
+      "historical_sha256": "4737e2c752a4422a620c427a60fd8eee3b70d536aded3b4b92fa2dd212cff667",
+      "sha256": "4737e2c752a4422a620c427a60fd8eee3b70d536aded3b4b92fa2dd212cff667"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/__init__.py",
+      "bytes": 276,
+      "matches_historical_binding": true,
+      "historical_sha256": "c852cd49ff4ac55b741f8745cf09ff11b07bfcc7fc73d43c6d6a0658c3efb4d2",
+      "sha256": "c852cd49ff4ac55b741f8745cf09ff11b07bfcc7fc73d43c6d6a0658c3efb4d2"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/accounting.py",
+      "bytes": 3430,
+      "matches_historical_binding": true,
+      "historical_sha256": "400c4d33cf61d0907e2bcdccd5d1fcc29b20efc50878c457f61934d53d218e7a",
+      "sha256": "400c4d33cf61d0907e2bcdccd5d1fcc29b20efc50878c457f61934d53d218e7a"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/attention.py",
+      "bytes": 2932,
+      "matches_historical_binding": true,
+      "historical_sha256": "15a205425abe7744b9b9b6b70b737c5abce2a56873bd2961f1ffa1ef589115b5",
+      "sha256": "15a205425abe7744b9b9b6b70b737c5abce2a56873bd2961f1ffa1ef589115b5"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/authority.py",
+      "bytes": 3452,
+      "matches_historical_binding": true,
+      "historical_sha256": "fb85529421263724c89cb51b6a2dcfc6cfde05800f26c5f670dc182ad3132594",
+      "sha256": "fb85529421263724c89cb51b6a2dcfc6cfde05800f26c5f670dc182ad3132594"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/checkpoint.py",
+      "bytes": 4831,
+      "matches_historical_binding": true,
+      "historical_sha256": "86f8ab7d05a6f831c37b083895e3756cc6bfbf779f3655803b60f2c09a62005a",
+      "sha256": "86f8ab7d05a6f831c37b083895e3756cc6bfbf779f3655803b60f2c09a62005a"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/controller.py",
+      "bytes": 13585,
+      "matches_historical_binding": true,
+      "historical_sha256": "8aed7164f2800172868f64ce85ec0e113c3741be09b7f21051bf479927c8518a",
+      "sha256": "8aed7164f2800172868f64ce85ec0e113c3741be09b7f21051bf479927c8518a"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/data.py",
+      "bytes": 8221,
+      "matches_historical_binding": true,
+      "historical_sha256": "4703d847db3bb4a06558d17060e6ebab36c148a104a9752af20fd19502f11313",
+      "sha256": "4703d847db3bb4a06558d17060e6ebab36c148a104a9752af20fd19502f11313"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/delivery.py",
+      "bytes": 8450,
+      "matches_historical_binding": true,
+      "historical_sha256": "e3055d0aa9fe2edb76c408410d5688e24c83db325cb1a75bcae217056b63696c",
+      "sha256": "e3055d0aa9fe2edb76c408410d5688e24c83db325cb1a75bcae217056b63696c"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/diagnostics.py",
+      "bytes": 23421,
+      "matches_historical_binding": true,
+      "historical_sha256": "e3d8d3c3b6980b90ed924f4c54932688a0f39f20e3b7bade843a9fd7df6dac09",
+      "sha256": "e3d8d3c3b6980b90ed924f4c54932688a0f39f20e3b7bade843a9fd7df6dac09"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/differentiable.py",
+      "bytes": 12014,
+      "matches_historical_binding": true,
+      "historical_sha256": "cd8a944d4b46a0e5cf5b0301b43b0a1f881a0efb97ed6c5f8d047c0bcbc5737b",
+      "sha256": "cd8a944d4b46a0e5cf5b0301b43b0a1f881a0efb97ed6c5f8d047c0bcbc5737b"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/envelope.py",
+      "bytes": 3162,
+      "matches_historical_binding": true,
+      "historical_sha256": "cbe4f2bc3157191d3e9773cdc73cbc70969229f7d30d2df231d97840e2cfd081",
+      "sha256": "cbe4f2bc3157191d3e9773cdc73cbc70969229f7d30d2df231d97840e2cfd081"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/evaluation.py",
+      "bytes": 12577,
+      "matches_historical_binding": true,
+      "historical_sha256": "a8030416c0d320eccee0858e8f1b10da9cee7580535251991d171c0992869e9d",
+      "sha256": "a8030416c0d320eccee0858e8f1b10da9cee7580535251991d171c0992869e9d"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/execution_contracts.py",
+      "bytes": 7979,
+      "matches_historical_binding": true,
+      "historical_sha256": "7187fef8c4c5de50c49cfb8a1e28028fa716468b44e5dea2dec88a056f9dd713",
+      "sha256": "7187fef8c4c5de50c49cfb8a1e28028fa716468b44e5dea2dec88a056f9dd713"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/handoff.py",
+      "bytes": 22152,
+      "matches_historical_binding": true,
+      "historical_sha256": "6cfc6206bcccae5030b148df6a929f16d82b7bbf03db81407349840a650dc5f3",
+      "sha256": "6cfc6206bcccae5030b148df6a929f16d82b7bbf03db81407349840a650dc5f3"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/learning.py",
+      "bytes": 8109,
+      "matches_historical_binding": true,
+      "historical_sha256": "d884a90cb6432ad040bffa158a5d0f3eb41299e09f09b84c531011ff30188b6d",
+      "sha256": "d884a90cb6432ad040bffa158a5d0f3eb41299e09f09b84c531011ff30188b6d"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/live_logs.py",
+      "bytes": 3937,
+      "matches_historical_binding": true,
+      "historical_sha256": "010885fba383a5efeb204c8ad752275debc52915cad732d09cf52e69c1725b63",
+      "sha256": "010885fba383a5efeb204c8ad752275debc52915cad732d09cf52e69c1725b63"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/notebook.py",
+      "bytes": 9496,
+      "matches_historical_binding": true,
+      "historical_sha256": "aa0c97678814466fedaf162c0d2134ccf8f0af474abbd8a8d4abf385a6854052",
+      "sha256": "aa0c97678814466fedaf162c0d2134ccf8f0af474abbd8a8d4abf385a6854052"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/objectives.py",
+      "bytes": 11317,
+      "matches_historical_binding": true,
+      "historical_sha256": "23a0d06400c38abe43f1dbefe50a26c63ca3757e55c5488ade059a8a990b11c0",
+      "sha256": "23a0d06400c38abe43f1dbefe50a26c63ca3757e55c5488ade059a8a990b11c0"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/progress.py",
+      "bytes": 1218,
+      "matches_historical_binding": true,
+      "historical_sha256": "6b07ac7946f56c7168a0ae6c1425605af03895f66b09731d203895559b3c78e6",
+      "sha256": "6b07ac7946f56c7168a0ae6c1425605af03895f66b09731d203895559b3c78e6"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/roles.py",
+      "bytes": 9077,
+      "matches_historical_binding": true,
+      "historical_sha256": "b7b3317b7dacfe2a4bad410a47c0d566e273e4e18d11cc13936565428d97b70e",
+      "sha256": "b7b3317b7dacfe2a4bad410a47c0d566e273e4e18d11cc13936565428d97b70e"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/runtime.py",
+      "bytes": 4573,
+      "matches_historical_binding": true,
+      "historical_sha256": "a3547b31b8c7367c1269102c3d18b6420aa182b45abb6b6889ae6d80deefeb6a",
+      "sha256": "a3547b31b8c7367c1269102c3d18b6420aa182b45abb6b6889ae6d80deefeb6a"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/source_admission.py",
+      "bytes": 29256,
+      "matches_historical_binding": true,
+      "historical_sha256": "deb3ec56553aa5a2c537da5a62da90f347112cb22879ce0bcced4efacfa751f4",
+      "sha256": "deb3ec56553aa5a2c537da5a62da90f347112cb22879ce0bcced4efacfa751f4"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/source_authority.py",
+      "bytes": 1909,
+      "matches_historical_binding": true,
+      "historical_sha256": "a6ae62baaa49a500e772bb0c01201360764a8d0645b65ce2ef96e59ec835c835",
+      "sha256": "a6ae62baaa49a500e772bb0c01201360764a8d0645b65ce2ef96e59ec835c835"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/source_contracts.py",
+      "bytes": 14114,
+      "matches_historical_binding": true,
+      "historical_sha256": "1e86b666f92aae28fb9a733159854e560e23f8899f3d71bd1c89fb8a6d750c64",
+      "sha256": "1e86b666f92aae28fb9a733159854e560e23f8899f3d71bd1c89fb8a6d750c64"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/tensor_checks.py",
+      "bytes": 6236,
+      "matches_historical_binding": true,
+      "historical_sha256": "4b78e94eb0f133f8b95637c642363250e79988016ebd506848ec9fb35fc4f5d7",
+      "sha256": "4b78e94eb0f133f8b95637c642363250e79988016ebd506848ec9fb35fc4f5d7"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/terminal_roles.py",
+      "bytes": 5374,
+      "matches_historical_binding": true,
+      "historical_sha256": "3e27c362598b82451987cfb877a0aeffd5bd470227b88a8b49cfd3af8eafde06",
+      "sha256": "3e27c362598b82451987cfb877a0aeffd5bd470227b88a8b49cfd3af8eafde06"
+    },
+    {
+      "path": "pollux/quality_recovery/c4/verification.py",
+      "bytes": 26722,
+      "matches_historical_binding": true,
+      "historical_sha256": "b8b07692a336a1e4d0a77170ef2df6730e9e7b067a28850d0778f0f8d8ed4ed1",
+      "sha256": "b8b07692a336a1e4d0a77170ef2df6730e9e7b067a28850d0778f0f8d8ed4ed1"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/__init__.py",
+      "bytes": 237,
+      "matches_historical_binding": true,
+      "historical_sha256": "16fcdc788d4fd264cf7fdf095c102df7e55293541f964f7fd3d89271fa4db9ba",
+      "sha256": "16fcdc788d4fd264cf7fdf095c102df7e55293541f964f7fd3d89271fa4db9ba"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/c2_evaluation.py",
+      "bytes": 10777,
+      "matches_historical_binding": true,
+      "historical_sha256": "84563576fbbd02d0c99ba139325a08e704e52166cdfcb55cb1fbc0e3b001a3b3",
+      "sha256": "84563576fbbd02d0c99ba139325a08e704e52166cdfcb55cb1fbc0e3b001a3b3"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/codec.py",
+      "bytes": 5552,
+      "matches_historical_binding": true,
+      "historical_sha256": "fa16316a49e5b8f6e60bc0e32edc574f1fbfe323cc31941163c369a343c76701",
+      "sha256": "fa16316a49e5b8f6e60bc0e32edc574f1fbfe323cc31941163c369a343c76701"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/dual_native.py",
+      "bytes": 3076,
+      "matches_historical_binding": true,
+      "historical_sha256": "228849589e99fa3155f1ef41f51a6dc40e6f48c2f2fcf378e1a04b22f423b9da",
+      "sha256": "228849589e99fa3155f1ef41f51a6dc40e6f48c2f2fcf378e1a04b22f423b9da"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/dynamics.py",
+      "bytes": 7378,
+      "matches_historical_binding": true,
+      "historical_sha256": "c74116d18e683aaaca348c427977ee9be7060c30a28b85ef306100af8a70ddc7",
+      "sha256": "c74116d18e683aaaca348c427977ee9be7060c30a28b85ef306100af8a70ddc7"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/evaluation.py",
+      "bytes": 6382,
+      "matches_historical_binding": true,
+      "historical_sha256": "dcce4327500209d9959e2ec02447d119fbfda3a57ea6e3c6e1514a10e3611d4e",
+      "sha256": "dcce4327500209d9959e2ec02447d119fbfda3a57ea6e3c6e1514a10e3611d4e"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/generation.py",
+      "bytes": 3390,
+      "matches_historical_binding": true,
+      "historical_sha256": "928ebb02121590cd857747dc120517ef01013c935e91756c63fe0837bd570de8",
+      "sha256": "928ebb02121590cd857747dc120517ef01013c935e91756c63fe0837bd570de8"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/host_policy.py",
+      "bytes": 3800,
+      "matches_historical_binding": true,
+      "historical_sha256": "c22f88ca5260d72530543a5495d200de8eab31fabd34bc23c376cb2ba234714d",
+      "sha256": "c22f88ca5260d72530543a5495d200de8eab31fabd34bc23c376cb2ba234714d"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/integration.py",
+      "bytes": 22422,
+      "matches_historical_binding": true,
+      "historical_sha256": "5b055f3c93a2e9bcb2abb6874b09581829a75c36bb823c632095f2eb4a858826",
+      "sha256": "5b055f3c93a2e9bcb2abb6874b09581829a75c36bb823c632095f2eb4a858826"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/losses.py",
+      "bytes": 2204,
+      "matches_historical_binding": true,
+      "historical_sha256": "f1d0f39b952485a4da51d3156efad13f946b41b5569454904f7b9e030474afc7",
+      "sha256": "f1d0f39b952485a4da51d3156efad13f946b41b5569454904f7b9e030474afc7"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/pipeline.py",
+      "bytes": 20254,
+      "matches_historical_binding": true,
+      "historical_sha256": "2e6e72b3f4499f033b3ee81c34ee499da294e646888766a078a0598c72cd18ca",
+      "sha256": "2e6e72b3f4499f033b3ee81c34ee499da294e646888766a078a0598c72cd18ca"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/production.py",
+      "bytes": 7893,
+      "matches_historical_binding": true,
+      "historical_sha256": "a9aa259e1c6cdbc66b0e4aa9a25df3abb7df06ccfcd2814dc06f35f6cd99354b",
+      "sha256": "a9aa259e1c6cdbc66b0e4aa9a25df3abb7df06ccfcd2814dc06f35f6cd99354b"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/runtime.py",
+      "bytes": 12627,
+      "matches_historical_binding": true,
+      "historical_sha256": "07c23619ed37530103632361cce88a858f4bae3ac1393fa54318721a3f12de15",
+      "sha256": "07c23619ed37530103632361cce88a858f4bae3ac1393fa54318721a3f12de15"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/sampling.py",
+      "bytes": 3916,
+      "matches_historical_binding": true,
+      "historical_sha256": "a67fa405c265b519191574a30338e2c6c98c23472c75296d772ff69a89d5b974",
+      "sha256": "a67fa405c265b519191574a30338e2c6c98c23472c75296d772ff69a89d5b974"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/source.py",
+      "bytes": 14532,
+      "matches_historical_binding": true,
+      "historical_sha256": "1a4aae926ab8134bc4a1f60161e4722a6ed170c189fd386ca83f51fc624976e7",
+      "sha256": "1a4aae926ab8134bc4a1f60161e4722a6ed170c189fd386ca83f51fc624976e7"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/state_compare.py",
+      "bytes": 6080,
+      "matches_historical_binding": true,
+      "historical_sha256": "08c54993c6969ca3293586633c686d58b2e67ed4dbbb66462bd530802e1ab2eb",
+      "sha256": "08c54993c6969ca3293586633c686d58b2e67ed4dbbb66462bd530802e1ab2eb"
+    },
+    {
+      "path": "pollux/quality_recovery/d2c2/training.py",
+      "bytes": 6405,
+      "matches_historical_binding": true,
+      "historical_sha256": "6d8355f7e5f00dbd226a69783879363d392afb8f16ab5c034a2d59ec5f936fdd",
+      "sha256": "6d8355f7e5f00dbd226a69783879363d392afb8f16ab5c034a2d59ec5f936fdd"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/__init__.py",
+      "bytes": 418,
+      "matches_historical_binding": true,
+      "historical_sha256": "2fb28073b6b0e942625af13b03ca45e41f47799c803c79cd48d110a4ba121045",
+      "sha256": "2fb28073b6b0e942625af13b03ca45e41f47799c803c79cd48d110a4ba121045"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_contracts.py",
+      "bytes": 6340,
+      "matches_historical_binding": true,
+      "historical_sha256": "d6a471d32378b049a893cebd2a2cda32a61eaa521f620d3cff16dddd80642068",
+      "sha256": "d6a471d32378b049a893cebd2a2cda32a61eaa521f620d3cff16dddd80642068"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_metrics.py",
+      "bytes": 9018,
+      "matches_historical_binding": true,
+      "historical_sha256": "bf38f99bc81a22868331b08fab45ce93a4fd1e0129fac3bbf2a44c2263879736",
+      "sha256": "bf38f99bc81a22868331b08fab45ce93a4fd1e0129fac3bbf2a44c2263879736"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/context_diagnostics.py",
+      "bytes": 12606,
+      "matches_historical_binding": true,
+      "historical_sha256": "7b180f62c3a3c8e7fdaa7643d627e7252fdd4fc561347d25313d22b38dfca4fb",
+      "sha256": "7b180f62c3a3c8e7fdaa7643d627e7252fdd4fc561347d25313d22b38dfca4fb"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/contracts.py",
+      "bytes": 8228,
+      "matches_historical_binding": true,
+      "historical_sha256": "8e3d54090298def779497eadb5b3fbca3a6617e65d4d43af25163c8d82c4ca88",
+      "sha256": "8e3d54090298def779497eadb5b3fbca3a6617e65d4d43af25163c8d82c4ca88"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/fullcourt_repair_geometry.py",
+      "bytes": 8756,
+      "matches_historical_binding": true,
+      "historical_sha256": "9c486a58caccf1e70d0d207ba25b25d1daa5db038beeb12a5f7ee11c17b17bfe",
+      "sha256": "9c486a58caccf1e70d0d207ba25b25d1daa5db038beeb12a5f7ee11c17b17bfe"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/stage1_preflight_common.py",
+      "bytes": 6491,
+      "matches_historical_binding": true,
+      "historical_sha256": "9146f1023c4e5e6aa296522becdc0babfacfaa274593387432e1bca7c0a4c2e3",
+      "sha256": "9146f1023c4e5e6aa296522becdc0babfacfaa274593387432e1bca7c0a4c2e3"
+    },
+    {
+      "path": "pollux/quality_recovery/ps7_cold_primitives.py",
+      "bytes": 9646,
+      "matches_historical_binding": true,
+      "historical_sha256": "0d7d2d32a3672cb6c670b45cc72064589c428ac711e554134f2210cfc544e7e1",
+      "sha256": "0d7d2d32a3672cb6c670b45cc72064589c428ac711e554134f2210cfc544e7e1"
+    },
+    {
+      "path": "pollux/quality_recovery/ps7_common.py",
+      "bytes": 3784,
+      "matches_historical_binding": true,
+      "historical_sha256": "a69a75162ad0a7c645eb23f566eb007cf1704a48ed3920953e7e730fae48f74f",
+      "sha256": "a69a75162ad0a7c645eb23f566eb007cf1704a48ed3920953e7e730fae48f74f"
+    },
+    {
+      "path": "pollux/quality_recovery/r01/__init__.py",
+      "bytes": 586,
+      "matches_historical_binding": true,
+      "historical_sha256": "a552bc49c890ad820853753bfc0fb266c06134a23e37c98bf199f771d6a30674",
+      "sha256": "a552bc49c890ad820853753bfc0fb266c06134a23e37c98bf199f771d6a30674"
+    },
+    {
+      "path": "pollux/quality_recovery/r01/gpu_runtime.py",
+      "bytes": 10130,
+      "matches_historical_binding": true,
+      "historical_sha256": "77b0269eadb9a2bb3a1f40658f1203994b4579324a0b99cc5dcef9a9ce0406da",
+      "sha256": "77b0269eadb9a2bb3a1f40658f1203994b4579324a0b99cc5dcef9a9ce0406da"
+    },
+    {
+      "path": "pollux/quality_recovery/r02/__init__.py",
+      "bytes": 600,
+      "matches_historical_binding": true,
+      "historical_sha256": "233ec4ea227a1f17c45f435ff8b454439a38e8158addc7d67334cd277c786304",
+      "sha256": "233ec4ea227a1f17c45f435ff8b454439a38e8158addc7d67334cd277c786304"
+    },
+    {
+      "path": "pollux/quality_recovery/r02/gpu_runtime.py",
+      "bytes": 7579,
+      "matches_historical_binding": true,
+      "historical_sha256": "0c6637b55a79d530a83bfc522c26d7f471b1cfd53e1a3a7317ee0a4272d5f9da",
+      "sha256": "0c6637b55a79d530a83bfc522c26d7f471b1cfd53e1a3a7317ee0a4272d5f9da"
+    },
+    {
+      "path": "pollux/quality_recovery/r02/model.py",
+      "bytes": 6091,
+      "matches_historical_binding": true,
+      "historical_sha256": "0574fe0125a92921ba17fcc32ba4c1af3b9e991c6229e6a7173624b84ef09163",
+      "sha256": "0574fe0125a92921ba17fcc32ba4c1af3b9e991c6229e6a7173624b84ef09163"
+    },
+    {
+      "path": "pollux/quality_recovery/r02/packaging.py",
+      "bytes": 3762,
+      "matches_historical_binding": true,
+      "historical_sha256": "993559dd6e4acc5c112d5c0c774a4c0ca033995f138ca045b80e39bda67d1082",
+      "sha256": "993559dd6e4acc5c112d5c0c774a4c0ca033995f138ca045b80e39bda67d1082"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_close.py",
+      "bytes": 22095,
+      "matches_historical_binding": true,
+      "historical_sha256": "eb3f1d475fb37e9bfedeb4486e9143373f0529b762c8ea8e671fbc074aae8555",
+      "sha256": "eb3f1d475fb37e9bfedeb4486e9143373f0529b762c8ea8e671fbc074aae8555"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_cold.py",
+      "bytes": 14983,
+      "matches_historical_binding": true,
+      "historical_sha256": "15ad1e7f1fe122ba36845f7454eaf98c3addc50622399563c04adaf76dcbc2f2",
+      "sha256": "15ad1e7f1fe122ba36845f7454eaf98c3addc50622399563c04adaf76dcbc2f2"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_common.py",
+      "bytes": 10793,
+      "matches_historical_binding": true,
+      "historical_sha256": "6e91259cf85d5ad321e93e543aa3766b259c712be5054a024e8769ba6a8176f4",
+      "sha256": "6e91259cf85d5ad321e93e543aa3766b259c712be5054a024e8769ba6a8176f4"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_completeness.py",
+      "bytes": 6590,
+      "matches_historical_binding": true,
+      "historical_sha256": "6b49afd8149683336c4cd3fd84f469028963eeaca1023512d9f9f8ce0af4e06b",
+      "sha256": "6b49afd8149683336c4cd3fd84f469028963eeaca1023512d9f9f8ce0af4e06b"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_control.py",
+      "bytes": 4199,
+      "matches_historical_binding": true,
+      "historical_sha256": "f6f49e3a2a46e07f80769e13f78220924b15bf195f57c998909c35d6c6b52c3f",
+      "sha256": "f6f49e3a2a46e07f80769e13f78220924b15bf195f57c998909c35d6c6b52c3f"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_observer.py",
+      "bytes": 6712,
+      "matches_historical_binding": true,
+      "historical_sha256": "53d925e6cb38ac9757e22bcf80dfa136b646181e3df0fc2bc72e5e060e52baa5",
+      "sha256": "53d925e6cb38ac9757e22bcf80dfa136b646181e3df0fc2bc72e5e060e52baa5"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_runtime.py",
+      "bytes": 23396,
+      "matches_historical_binding": true,
+      "historical_sha256": "b42297bf9bf338859ab310c18a5808640ec96138896d54092ffb41c2e0bc620e",
+      "sha256": "b42297bf9bf338859ab310c18a5808640ec96138896d54092ffb41c2e0bc620e"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_cold_index.py",
+      "bytes": 12573,
+      "matches_historical_binding": true,
+      "historical_sha256": "e08879add13432aa17423466e32eee878f16aa9f4cfd4deb3508c53d7f7daf33",
+      "sha256": "e08879add13432aa17423466e32eee878f16aa9f4cfd4deb3508c53d7f7daf33"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_cold_source.py",
+      "bytes": 21224,
+      "matches_historical_binding": true,
+      "historical_sha256": "75dca5da764c26e75531ddec9efa2a9e925ce6fac34384a6941c3db9002caac0",
+      "sha256": "75dca5da764c26e75531ddec9efa2a9e925ce6fac34384a6941c3db9002caac0"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_common.py",
+      "bytes": 13364,
+      "matches_historical_binding": true,
+      "historical_sha256": "3849dc1ca206387c7c314befb623a51053dbff63ea801816153bec93cd81f236",
+      "sha256": "3849dc1ca206387c7c314befb623a51053dbff63ea801816153bec93cd81f236"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_reader.py",
+      "bytes": 6026,
+      "matches_historical_binding": true,
+      "historical_sha256": "bf0e97c3398cf003d168ed06373e180e311f00a08e562143e2c5d00700a2aebd",
+      "sha256": "bf0e97c3398cf003d168ed06373e180e311f00a08e562143e2c5d00700a2aebd"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_science.py",
+      "bytes": 8318,
+      "matches_historical_binding": true,
+      "historical_sha256": "e54758f0865bf6f1e1445fac8e089408464d48d747e2c91dd69c35423698641e",
+      "sha256": "e54758f0865bf6f1e1445fac8e089408464d48d747e2c91dd69c35423698641e"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_v12_common.py",
+      "bytes": 3578,
+      "matches_historical_binding": true,
+      "historical_sha256": "e25626b9c2d34eef2c011ad31b6ce0cacf41a154d7f4fab332c9bbcf71b3c36a",
+      "sha256": "e25626b9c2d34eef2c011ad31b6ce0cacf41a154d7f4fab332c9bbcf71b3c36a"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_v12_job.py",
+      "bytes": 3399,
+      "matches_historical_binding": true,
+      "historical_sha256": "d05f8eefd1e2a553a2636f508d899b2ef94bb4ee2703ecec95b3e82aee0d3c8b",
+      "sha256": "d05f8eefd1e2a553a2636f508d899b2ef94bb4ee2703ecec95b3e82aee0d3c8b"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_after_a_contract.py",
+      "bytes": 12913,
+      "matches_historical_binding": true,
+      "historical_sha256": "c42549270e7d42494e156925d242dd170b0686441d800df449033d82f6f61a8f",
+      "sha256": "c42549270e7d42494e156925d242dd170b0686441d800df449033d82f6f61a8f"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_after_a_io.py",
+      "bytes": 4477,
+      "matches_historical_binding": false,
+      "historical_sha256": "80f9097a1147f7d472ca3af44577faccb300c917732602890dc09e50f2d13a75",
+      "sha256": "aeabe7e4f27fa943fdc46ada7a101e6b1bd121afe5fc3e6c4e45f4717f786eb5"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_cold_policy.py",
+      "bytes": 3865,
+      "matches_historical_binding": true,
+      "historical_sha256": "66fe2996d55758239cd5304dc498c4f8c9f4934efd34d2a31aff602d00719af4",
+      "sha256": "66fe2996d55758239cd5304dc498c4f8c9f4934efd34d2a31aff602d00719af4"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_policy.py",
+      "bytes": 9964,
+      "matches_historical_binding": true,
+      "historical_sha256": "790df4ed9fd47d7ee19e7ec3cfc220b711ab589bf2a7bd43178cb914854e9eb9",
+      "sha256": "790df4ed9fd47d7ee19e7ec3cfc220b711ab589bf2a7bd43178cb914854e9eb9"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_runtime.py",
+      "bytes": 9522,
+      "matches_historical_binding": true,
+      "historical_sha256": "67dcac79f9c18a1011d03c857ee0e00190ef48d0e6d353829fe6085219faf756",
+      "sha256": "67dcac79f9c18a1011d03c857ee0e00190ef48d0e6d353829fe6085219faf756"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_verify.py",
+      "bytes": 22601,
+      "matches_historical_binding": true,
+      "historical_sha256": "3a932b8bf8cc0b02997276c4a3f375e66f3ed8abb5a3c5acb5188609076d7a13",
+      "sha256": "3a932b8bf8cc0b02997276c4a3f375e66f3ed8abb5a3c5acb5188609076d7a13"
+    },
+    {
+      "path": "pollux/quality_recovery/r1o_io.py",
+      "bytes": 10014,
+      "matches_historical_binding": true,
+      "historical_sha256": "f63062072bb4d14a6e8ab50210a2b8cc90c123a1d1f5394734f0698f5eda67bc",
+      "sha256": "f63062072bb4d14a6e8ab50210a2b8cc90c123a1d1f5394734f0698f5eda67bc"
+    },
+    {
+      "path": "pollux/quality_recovery/r1s/__init__.py",
+      "bytes": 80,
+      "matches_historical_binding": true,
+      "historical_sha256": "ac31ca22e8d0418e0543bf0b19d8ce2d342fbcc806a0412f32cfbe7fc222d70a",
+      "sha256": "ac31ca22e8d0418e0543bf0b19d8ce2d342fbcc806a0412f32cfbe7fc222d70a"
+    },
+    {
+      "path": "pollux/quality_recovery/r1s/subset_reader.py",
+      "bytes": 6178,
+      "matches_historical_binding": true,
+      "historical_sha256": "7600dbe8e524fa0082d2843aed8146f187c5af96004cf28f381eb52fa1921a80",
+      "sha256": "7600dbe8e524fa0082d2843aed8146f187c5af96004cf28f381eb52fa1921a80"
+    },
+    {
+      "path": "scripts/c3_close.py",
+      "bytes": 14414,
+      "matches_historical_binding": true,
+      "historical_sha256": "e81bcd6158651480bd62cb64297bd7cc330c1eee22e44219453cbcbe369b0681",
+      "sha256": "e81bcd6158651480bd62cb64297bd7cc330c1eee22e44219453cbcbe369b0681"
+    },
+    {
+      "path": "scripts/c3_freeze.py",
+      "bytes": 40760,
+      "matches_historical_binding": false,
+      "historical_sha256": "e7ba40a519694d31ce4e8c31b17efdcf1f2319659c9288d7da20d12045649781",
+      "sha256": "0ab9114023583e65f9d95ca43c8c69d40c753a7593275f4b0eaf9e4cc44a27f9"
+    },
+    {
+      "path": "scripts/c3_guardfix1_delivery.py",
+      "bytes": 24853,
+      "matches_historical_binding": true,
+      "historical_sha256": "92f24d485c61d8b8a8a40f4e94a17ed773808d9cb7bbf86cd2775b0444f112bf",
+      "sha256": "92f24d485c61d8b8a8a40f4e94a17ed773808d9cb7bbf86cd2775b0444f112bf"
+    },
+    {
+      "path": "scripts/c3_kaggle.py",
+      "bytes": 22974,
+      "matches_historical_binding": true,
+      "historical_sha256": "305ebbbdcca2cc7e90fc01b7cd4ad12b4f67ddc9ef9377c065f59df89b672a3b",
+      "sha256": "305ebbbdcca2cc7e90fc01b7cd4ad12b4f67ddc9ef9377c065f59df89b672a3b"
+    },
+    {
+      "path": "scripts/c3_kernel_route.py",
+      "bytes": 24891,
+      "matches_historical_binding": true,
+      "historical_sha256": "7db67aacdb9ee557472dffbb5852bbf095ebd84a2b6a87c18c25561b9bb23cb6",
+      "sha256": "7db67aacdb9ee557472dffbb5852bbf095ebd84a2b6a87c18c25561b9bb23cb6"
+    },
+    {
+      "path": "scripts/c3_transport_completion.py",
+      "bytes": 14232,
+      "matches_historical_binding": true,
+      "historical_sha256": "a4e1bac0f75e9f328299573ddb92f0df95a38a451829e70af94db3228b036444",
+      "sha256": "a4e1bac0f75e9f328299573ddb92f0df95a38a451829e70af94db3228b036444"
+    },
+    {
+      "path": "scripts/c4_admin.py",
+      "bytes": 6602,
+      "matches_historical_binding": true,
+      "historical_sha256": "8c9652fef6676a7a36681ec97ff328ac518c06c5abb5e0c8d060699581b13244",
+      "sha256": "8c9652fef6676a7a36681ec97ff328ac518c06c5abb5e0c8d060699581b13244"
+    },
+    {
+      "path": "scripts/c4_close.py",
+      "bytes": 12125,
+      "matches_historical_binding": true,
+      "historical_sha256": "ad0458ab73d850b6a26d5494f0d2148f78a89cb93a7681b765639abeaa402b38",
+      "sha256": "ad0458ab73d850b6a26d5494f0d2148f78a89cb93a7681b765639abeaa402b38"
+    },
+    {
+      "path": "scripts/c4_document_actual_source.py",
+      "bytes": 14672,
+      "matches_historical_binding": true,
+      "historical_sha256": "4f327abe7f191df84807344cd91b2a3502cd48b8dec0bb704cadda79183f64da",
+      "sha256": "4f327abe7f191df84807344cd91b2a3502cd48b8dec0bb704cadda79183f64da"
+    },
+    {
+      "path": "scripts/c4_freeze.py",
+      "bytes": 33030,
+      "matches_historical_binding": false,
+      "historical_sha256": "507d90898ca435e98ad14b16f8502f76b01c4c5ef19f04d8ee5a24a0f991f7b0",
+      "sha256": "7273b58c386057fc420702b89cb58d74b416aa0000c603e0865d7df36af4c8cc"
+    },
+    {
+      "path": "scripts/c4_gpu.py",
+      "bytes": 796,
+      "matches_historical_binding": true,
+      "historical_sha256": "ca676b60c6ff5cc5ab86d9b389ac36fb92db8744be1425deb3980e864e54168e",
+      "sha256": "ca676b60c6ff5cc5ab86d9b389ac36fb92db8744be1425deb3980e864e54168e"
+    },
+    {
+      "path": "scripts/c4_kaggle.py",
+      "bytes": 25665,
+      "matches_historical_binding": true,
+      "historical_sha256": "e9ca7675673015aac0d58cd59e1a4a5af08a6e6bf69976f6b59866cb1aeda2d8",
+      "sha256": "e9ca7675673015aac0d58cd59e1a4a5af08a6e6bf69976f6b59866cb1aeda2d8"
+    },
+    {
+      "path": "scripts/c4_local_guard.py",
+      "bytes": 4662,
+      "matches_historical_binding": true,
+      "historical_sha256": "2617c9ddc324e19987b316c92222ae2f968f7066e555e647853b0142a5a0278a",
+      "sha256": "2617c9ddc324e19987b316c92222ae2f968f7066e555e647853b0142a5a0278a"
+    },
+    {
+      "path": "scripts/c4_preparation_software.py",
+      "bytes": 3174,
+      "matches_historical_binding": true,
+      "historical_sha256": "bf05dd27a0b717cd268a842db345696a1f90dc23faf02c24522016532df4e61f",
+      "sha256": "bf05dd27a0b717cd268a842db345696a1f90dc23faf02c24522016532df4e61f"
+    },
+    {
+      "path": "scripts/c4_prepare_source_decision.py",
+      "bytes": 25085,
+      "matches_historical_binding": true,
+      "historical_sha256": "7898e0bed74ab66c37df3a2f29966b0a2b0f1d78c50d9adac882118777b404ee",
+      "sha256": "7898e0bed74ab66c37df3a2f29966b0a2b0f1d78c50d9adac882118777b404ee"
+    },
+    {
+      "path": "scripts/c4_source_setup.py",
+      "bytes": 11642,
+      "matches_historical_binding": true,
+      "historical_sha256": "2bc48eea4587d2f82da05b173fa6d4e05589a63b33f1f88dac8e0220ffaf2fd2",
+      "sha256": "2bc48eea4587d2f82da05b173fa6d4e05589a63b33f1f88dac8e0220ffaf2fd2"
+    },
+    {
+      "path": "scripts/c4_source_software_checks.py",
+      "bytes": 3105,
+      "matches_historical_binding": true,
+      "historical_sha256": "4e863ddac62421c939f5ec806403fb1ab50b6f3d99646ab577d5dbaad05544f0",
+      "sha256": "4e863ddac62421c939f5ec806403fb1ab50b6f3d99646ab577d5dbaad05544f0"
+    },
+    {
+      "path": "scripts/c4_worker.py",
+      "bytes": 5559,
+      "matches_historical_binding": true,
+      "historical_sha256": "8376c920815c01721279f60f7ae9b97e62638d26ba065be7128a5f886d3cc77f",
+      "sha256": "8376c920815c01721279f60f7ae9b97e62638d26ba065be7128a5f886d3cc77f"
+    },
+    {
+      "path": "scripts/d2c2_stage01_gpu.py",
+      "bytes": 15686,
+      "matches_historical_binding": true,
+      "historical_sha256": "3dd45a5a6c73df305106c88150266c693350adbf4feabe4ea4f19066b98379fa",
+      "sha256": "3dd45a5a6c73df305106c88150266c693350adbf4feabe4ea4f19066b98379fa"
+    },
+    {
+      "path": "tests/test_c4_attention_routing.py",
+      "bytes": 5067,
+      "matches_historical_binding": true,
+      "historical_sha256": "c97c1c627e457693e5753bc82b5a53107b5cde072f11917328847140fee43109",
+      "sha256": "c97c1c627e457693e5753bc82b5a53107b5cde072f11917328847140fee43109"
+    },
+    {
+      "path": "tests/test_c4_execution_contracts.py",
+      "bytes": 8194,
+      "matches_historical_binding": true,
+      "historical_sha256": "bbe4cfa168e5bd2ca4373a281fad92afdd36e00dbc4104d65fa6f4e1766525b9",
+      "sha256": "bbe4cfa168e5bd2ca4373a281fad92afdd36e00dbc4104d65fa6f4e1766525b9"
+    },
+    {
+      "path": "tests/test_c4_main_route.py",
+      "bytes": 10946,
+      "matches_historical_binding": true,
+      "historical_sha256": "a89fdc4b816bbb8176600b108d080a098dc87440c4084cc60dc42dccccadffd2",
+      "sha256": "a89fdc4b816bbb8176600b108d080a098dc87440c4084cc60dc42dccccadffd2"
+    },
+    {
+      "path": "tests/test_c4_source_contracts.py",
+      "bytes": 15971,
+      "matches_historical_binding": true,
+      "historical_sha256": "afe76890343b9b14f8e2953163f9cbd8b0b24b283e9ea2bbe5bb1a670c065779",
+      "sha256": "afe76890343b9b14f8e2953163f9cbd8b0b24b283e9ea2bbe5bb1a670c065779"
+    }
+  ],
+  "scope": "125_SOURCE_FILES_WITH_THREE_EXPLICIT_OPERATOR_SANITIZATIONS",
+  "not_a_scientific_replication": true
+}

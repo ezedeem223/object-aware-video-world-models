@@ -1,0 +1,7 @@
+# Preserve exact scientific bytes, including the three inherited CRLF files.
+*.py -text -filter -ident -working-tree-encoding
+results/*.csv -text -filter -ident -working-tree-encoding
+SOURCE_MANIFEST.json -text -filter -ident -working-tree-encoding
+docs/C0_SOURCE_MANIFEST.json -text -filter -ident -working-tree-encoding
+RELEASE_MANIFEST.json -text -filter -ident -working-tree-encoding
+SHA256SUMS -text -filter -ident -working-tree-encoding

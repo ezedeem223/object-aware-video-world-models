@@ -1,0 +1,642 @@
+{
+  "scope": "EXISTING_C0_SOURCE_IDENTITIES_STATIC_PREPARATION_NOT_CURRENT_NEURAL_EXECUTION",
+  "files": [
+    {
+      "path": "pollux/__init__.py",
+      "bytes": 776,
+      "sha256": "f6cd0870e3faf19d855caf4ab780332b4257407d3bb744f930426fe0617a6f09",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/capacity.py",
+      "bytes": 9517,
+      "sha256": "c710bdcb10cda09a5b4a7895d695ecbbf5a55ff2ae0bb9e6f44eb1c022cf0d25",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/checkpoint.py",
+      "bytes": 3761,
+      "sha256": "b56845929055eb2d5af0c030c9d0efb9e53b738611cd2a2abbf092650385f7cf",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/continuous/__init__.py",
+      "bytes": 20247,
+      "sha256": "c318a3a1fb91fca322cf3246938dddfd1647f2249ad6be885133488091e367ef",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/cuda_pilot.py",
+      "bytes": 19481,
+      "sha256": "4fced1d35419a21542068d7458b0686589194f9bac1e8706c006d00408169401",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/data.py",
+      "bytes": 8459,
+      "sha256": "825801223e7d5e72a245b594e723dab9a7224adeb23a2cd3ee5854414fbcf341",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/discrete_transfer/__init__.py",
+      "bytes": 15340,
+      "sha256": "e06df901ebc560b460c6192ab2d32624bc2ca6c393a74b54c5633a262a66d076",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/model.py",
+      "bytes": 10267,
+      "sha256": "01955c506e053e415ee7fdd39db18a0e6c067e816a1667b0baac1c10f6ba3aaa",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/objective_repair/__init__.py",
+      "bytes": 11400,
+      "sha256": "c438bb680eef9ec517fc076b836bd7bafe72af517e0fe3c7e41b7340d3b91b57",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/offline.py",
+      "bytes": 8098,
+      "sha256": "49782a8168b4e5ae4a21e3f5f4bb835068fce9b31e38c52fc55efc99a50424d7",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/phase3/__init__.py",
+      "bytes": 8388,
+      "sha256": "dd3bd798d5a4aba4add923f638c03020d543a8adbcb0ff8d7dc243e908b163c7",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/phase4/__init__.py",
+      "bytes": 1818,
+      "sha256": "a31a6c49f4f91d846a3346521c48a0170c4a09d2a14f91250bf494fb581e6136",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/phase4/metrics.py",
+      "bytes": 9992,
+      "sha256": "964caddcfec095ae5e5bc330e4a1477f588ec435c8bd502f95d52a1ec4aa9d95",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/pilot.py",
+      "bytes": 7709,
+      "sha256": "265bb6213b3de2cfbf9dc142047e5f1c959ab2f0db71011060ef3c321e492272",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/__init__.py",
+      "bytes": 2669,
+      "sha256": "dc9ef419d2f50521dfb150193a87c89b75bc03df6e072744437ada7a71a367c5",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/__init__.py",
+      "bytes": 418,
+      "sha256": "2fb28073b6b0e942625af13b03ca45e41f47799c803c79cd48d110a4ba121045",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_common.py",
+      "bytes": 6537,
+      "sha256": "1fc422eebaedd8610e4c7209a8bbc64a6bc169c1d0a601b4398180d8016646f8",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_contracts.py",
+      "bytes": 6340,
+      "sha256": "d6a471d32378b049a893cebd2a2cda32a61eaa521f620d3cff16dddd80642068",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_data.py",
+      "bytes": 6845,
+      "sha256": "663b72fe541345588985ef80446df50d61077b22d0d759e7a2213e943cac66e0",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_common.py",
+      "bytes": 4657,
+      "sha256": "2818fd775e8d7eb0ea0f3a3c54798723de623edaa665d78beccb1f19700b0a15",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_evaluate.py",
+      "bytes": 10600,
+      "sha256": "9489bbddc424abe8cf50df3641863dc945347e6093957d580b77b5adb4d23628",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_metrics.py",
+      "bytes": 9018,
+      "sha256": "bf38f99bc81a22868331b08fab45ce93a4fd1e0129fac3bbf2a44c2263879736",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_reference.py",
+      "bytes": 5505,
+      "sha256": "bab269c7125e092a7714a0850ac54da5cc13db47983f84e61d2b0135b7959c50",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_train.py",
+      "bytes": 7996,
+      "sha256": "9be2b7b166c419ac95990301b8308b33d28cdcb1136cd4e87545973aecff159c",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_verify.py",
+      "bytes": 19691,
+      "sha256": "0f7cc204cf2b9571bd3a80fd40852766c50ce8739c56dfba200620604a958491",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_main_visuals.py",
+      "bytes": 4101,
+      "sha256": "1fef7f03f5cc942d682d1e938255b662d46f6a4b48c474afbb95da245c49e842",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/c0_profile.py",
+      "bytes": 16108,
+      "sha256": "d597881805c011d113b9083bd1e29ab0400c7df2e18a477dbb84ac4e604bbc25",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/conditional_data_codec.py",
+      "bytes": 19857,
+      "sha256": "77c58c1314651043819e8e1b86e9cedb9af5f8e3fa124f309444c3b07e729df3",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/context_diagnostics.py",
+      "bytes": 12606,
+      "sha256": "7b180f62c3a3c8e7fdaa7643d627e7252fdd4fc561347d25313d22b38dfca4fb",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/context_verification.py",
+      "bytes": 10549,
+      "sha256": "108e7338b659cd100f2d4e8eb54f722a45e503993e8fabb8615902ca223e7995",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/contracts.py",
+      "bytes": 8228,
+      "sha256": "8e3d54090298def779497eadb5b3fbca3a6617e65d4d43af25163c8d82c4ca88",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/diagnostics.py",
+      "bytes": 4072,
+      "sha256": "31fcd6d71603273c6a70058f04782747f2be4be2c77983841cb0179230438e8e",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/fullcourt_repair_geometry.py",
+      "bytes": 8756,
+      "sha256": "9c486a58caccf1e70d0d207ba25b25d1daa5db038beeb12a5f7ee11c17b17bfe",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/representation_repair.py",
+      "bytes": 15559,
+      "sha256": "0bfff53d6e1e233960589786d5a15b3614724d6c19ff9c192abc5ed68aa65629",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/stage1_audit.py",
+      "bytes": 25479,
+      "sha256": "c9da6d71a6f43d16d8aa3c3b1d23b6044ad909978a51cc5411b30a84a195be1b",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/stage1_fitpilot.py",
+      "bytes": 23647,
+      "sha256": "c65da56f146cb637fac62eed6a10cc0941a4eb86c67a97c8f2d1092cfce1e71c",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/stage1_preflight_common.py",
+      "bytes": 6491,
+      "sha256": "9146f1023c4e5e6aa296522becdc0babfacfaa274593387432e1bca7c0a4c2e3",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/stage1_preflight_runtime.py",
+      "bytes": 409,
+      "sha256": "d7a9b16c3f5ee14120e9a2c51f0f97b48d96832f1b882d91c99e0cb55d21116b",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/exploratory/stage1_verification.py",
+      "bytes": 22770,
+      "sha256": "a46c12595778144c92bd6e2d92d8dd977b6e3da0a5dfc0cbf8a65aaf8a91f7b4",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/ps7_cold_primitives.py",
+      "bytes": 9646,
+      "sha256": "0d7d2d32a3672cb6c670b45cc72064589c428ac711e554134f2210cfc544e7e1",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/ps7_common.py",
+      "bytes": 3784,
+      "sha256": "a69a75162ad0a7c645eb23f566eb007cf1704a48ed3920953e7e730fae48f74f",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_close.py",
+      "bytes": 22095,
+      "sha256": "eb3f1d475fb37e9bfedeb4486e9143373f0529b762c8ea8e671fbc074aae8555",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_cold.py",
+      "bytes": 14983,
+      "sha256": "15ad1e7f1fe122ba36845f7454eaf98c3addc50622399563c04adaf76dcbc2f2",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_common.py",
+      "bytes": 10793,
+      "sha256": "6e91259cf85d5ad321e93e543aa3766b259c712be5054a024e8769ba6a8176f4",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_completeness.py",
+      "bytes": 6590,
+      "sha256": "6b49afd8149683336c4cd3fd84f469028963eeaca1023512d9f9f8ce0af4e06b",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_control.py",
+      "bytes": 4199,
+      "sha256": "f6f49e3a2a46e07f80769e13f78220924b15bf195f57c998909c35d6c6b52c3f",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_observer.py",
+      "bytes": 6712,
+      "sha256": "53d925e6cb38ac9757e22bcf80dfa136b646181e3df0fc2bc72e5e060e52baa5",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_cold_v13_runtime.py",
+      "bytes": 23396,
+      "sha256": "b42297bf9bf338859ab310c18a5808640ec96138896d54092ffb41c2e0bc620e",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_cold_index.py",
+      "bytes": 12573,
+      "sha256": "e08879add13432aa17423466e32eee878f16aa9f4cfd4deb3508c53d7f7daf33",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_cold_source.py",
+      "bytes": 21224,
+      "sha256": "75dca5da764c26e75531ddec9efa2a9e925ce6fac34384a6941c3db9002caac0",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_common.py",
+      "bytes": 13364,
+      "sha256": "3849dc1ca206387c7c314befb623a51053dbff63ea801816153bec93cd81f236",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_reader.py",
+      "bytes": 6026,
+      "sha256": "bf0e97c3398cf003d168ed06373e180e311f00a08e562143e2c5d00700a2aebd",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_science.py",
+      "bytes": 8318,
+      "sha256": "e54758f0865bf6f1e1445fac8e089408464d48d747e2c91dd69c35423698641e",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_v12_common.py",
+      "bytes": 3578,
+      "sha256": "e25626b9c2d34eef2c011ad31b6ce0cacf41a154d7f4fab332c9bbcf71b3c36a",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main40_saved_exact_recovery_v12_job.py",
+      "bytes": 3399,
+      "sha256": "d05f8eefd1e2a553a2636f508d899b2ef94bb4ee2703ecec95b3e82aee0d3c8b",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_after_a_contract.py",
+      "bytes": 12913,
+      "sha256": "c42549270e7d42494e156925d242dd170b0686441d800df449033d82f6f61a8f",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_after_a_io.py",
+      "bytes": 4491,
+      "sha256": "80f9097a1147f7d472ca3af44577faccb300c917732602890dc09e50f2d13a75",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_cold_policy.py",
+      "bytes": 3865,
+      "sha256": "66fe2996d55758239cd5304dc498c4f8c9f4934efd34d2a31aff602d00719af4",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_policy.py",
+      "bytes": 9964,
+      "sha256": "790df4ed9fd47d7ee19e7ec3cfc220b711ab589bf2a7bd43178cb914854e9eb9",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_runtime.py",
+      "bytes": 9522,
+      "sha256": "67dcac79f9c18a1011d03c857ee0e00190ef48d0e6d353829fe6085219faf756",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1_main_verify.py",
+      "bytes": 22601,
+      "sha256": "3a932b8bf8cc0b02997276c4a3f375e66f3ed8abb5a3c5acb5188609076d7a13",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1o_io.py",
+      "bytes": 10014,
+      "sha256": "f63062072bb4d14a6e8ab50210a2b8cc90c123a1d1f5394734f0698f5eda67bc",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1s/__init__.py",
+      "bytes": 80,
+      "sha256": "ac31ca22e8d0418e0543bf0b19d8ce2d342fbcc806a0412f32cfbe7fc222d70a",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1s/contracts.py",
+      "bytes": 8683,
+      "sha256": "501af76c21a57d1051437e18eec257e669abebe2ebcf5337ffd0cc09f1be1865",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/quality_recovery/r1s/subset_reader.py",
+      "bytes": 6178,
+      "sha256": "7600dbe8e524fa0082d2843aed8146f187c5af96004cf28f381eb52fa1921a80",
+      "already_in_accepted157": true,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "pollux/readiness.py",
+      "bytes": 11059,
+      "sha256": "8a7570fae8e0d05ddb10f2c31ee1947c2a901945131fd6fbb27be1c2444677e8",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "scripts/readiness_evaluation.py",
+      "bytes": 2050,
+      "sha256": "fa82659051d226c2143e818124fa3b227f52db986a824df7ae5093b714d9dc44",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": null,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "scripts/run_c0_training_evaluation.py",
+      "bytes": 3580,
+      "sha256": "5337de07c9e19530c1ae7dc31b6542de8cf206b4aab18fd0e542ef1df9bfeb35",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "scripts/run_stage1_representation_preflight.py",
+      "bytes": 6843,
+      "sha256": "dc67e92f70eae7baa29d9e693b20d74141ce6f5feccf581860195a0527d3d71c",
+      "already_in_accepted157": false,
+      "matches_original_C0_frozen_binding": true,
+      "matches_final_legacy_source_snapshot": true,
+      "source_scope": "OWNED_PROJECT_SOURCE_WITH_PRIOR_METHOD_ATTRIBUTION"
+    },
+    {
+      "path": "configs/phase3_main_tf.json",
+      "bytes": 2871,
+      "sha256": "a59e4b14fc2649e1a88a6b124f75df6b0d7e6608711cbe5d3210f5f58724e70f",
+      "already_in_accepted157": false,
+      "source_scope": "UNCHANGED_DECLARED_CONFIGURATION_OR_UPSTREAM_NOTICE"
+    },
+    {
+      "path": "configs/phase3_selected_recipe_d1.json",
+      "bytes": 5037,
+      "sha256": "d3b8fdbd4c98909f6d228a0ecc472fee9674fd0106cee176a925c57d9a802f55",
+      "already_in_accepted157": false,
+      "source_scope": "UNCHANGED_DECLARED_CONFIGURATION_OR_UPSTREAM_NOTICE"
+    }
+  ],
+  "pinned_upstream": "4637ad570797ac39bd4c539af3782eb2c3fad8e5",
+  "no_production_grants_data_weights_or_ROM": true
+}

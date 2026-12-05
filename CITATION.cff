@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Cite this software and its methodological sources separately."
+type: software
+title: "Object-Aware Autoregressive Video World Models"
+version: "0.1.0"
+authors:
+  - family-names: "Sabbagh"
+    given-names: "Mohamad"
+abstract: "Independent compact video-world-model study of discrete representations, action-conditioned generation, closed-loop learning and measured inference; exposed-TRAIN feasibility with preserved negative qualification."
+url: "https://github.com/ezedeem223/object-aware-video-world-models"
+repository-code: "https://github.com/ezedeem223/object-aware-video-world-models"
+date-released: "2026-12-05"
+license: "MIT"

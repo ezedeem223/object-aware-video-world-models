@@ -1,0 +1,26 @@
+Object-Aware Autoregressive Video World Models
+
+The model implementation is based on Simulusion by Param Thakkar,
+https://github.com/ParamThakkar123/simulusion, at commit
+4637ad570797ac39bd4c539af3782eb2c3fad8e5.
+
+Copyright (c) 2025 Param Thakkar.
+The complete upstream MIT License is preserved in
+sources/licenses/simulusion-MIT.txt. Preserve that notice with copies or
+substantial portions of the upstream software.
+
+Architectural research reference:
+Micheli, Alonso and Fleuret, Transformers are Sample-Efficient World Models
+(IRIS), https://arxiv.org/abs/2209.00588 and
+https://github.com/eloialonso/iris.
+
+Repository-specific adapters, execution controls, evaluation and documentation
+are separate project work. This NOTICE does not apply the upstream code
+license to every project artifact, claim invention of the upstream architecture,
+or grant rights to ROMs, game observations, experimental weights or credentials.
+First-party software and documentation are distributed under the root MIT
+LICENSE, copyright (c) 2026 Mohamad Sabbagh, only to the extent of rights held.
+Existing third-party terms and the complete Simulusion notice remain applicable.
+The official IRIS code has separate GPL terms; it is cited as prior work, not
+relicensed here. Source permission does not cover withheld ROMs, states, native
+observations, datasets, masks/caches, weights, game-derived media or private logs.

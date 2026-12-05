@@ -1,0 +1,70 @@
+{
+  "scope": "Extracted existing frozen architecture, not a new training configuration",
+  "D2": {
+    "kind": "JOINT_CNN_FSQ_CNN",
+    "width": 64,
+    "downsamples": 3,
+    "residual_blocks_per_stage": 2,
+    "feature_norm": "GroupNorm8",
+    "activation": "SiLU",
+    "attention_resolutions": [
+      16,
+      8
+    ],
+    "levels": [
+      8,
+      8,
+      8
+    ],
+    "grid": [
+      8,
+      8
+    ],
+    "vocabulary": 512,
+    "quantized_channels": 3,
+    "output": "sigmoid_RGB01",
+    "fsq_shift": "atanh_zero_center_even",
+    "rounding": "nearest_even",
+    "bypass": false
+  },
+  "C2": {
+    "kind": "PRIMARY_FRAME_PARALLEL_BLOCK_CAUSAL",
+    "layers": 4,
+    "width": 128,
+    "heads": 4,
+    "FFN": 512,
+    "activation": "GELU",
+    "norm": "pre_LayerNorm",
+    "dropout": 0.1,
+    "eval_dropout": 0.0,
+    "tokens_per_frame": 64,
+    "action_positions": 1,
+    "block_positions": 65,
+    "context_blocks": 20,
+    "input_positions": 1300,
+    "vocabulary": 512,
+    "action_vocabulary": 6,
+    "positions": "spatial_type65_plus_temporal20",
+    "token_readouts": "spatial_t_predicts_same_cell_t_plus_1",
+    "reward_end_readout": "action_t",
+    "cache": "complete_layerwise_blocks_generated_only_reprime20"
+  },
+  "D2_parameters": 1293254,
+  "C2_parameters": 937221,
+  "precision": "FP32",
+  "seed": 20261128,
+  "optimizer": {
+    "name": "AdamW",
+    "lr": 0.0001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "matrix_weight_decay": 0.01,
+    "other_weight_decay": 0.0,
+    "gradient_clip": 10.0,
+    "schedule": "constant",
+    "embeddings_no_decay": true
+  }
+}

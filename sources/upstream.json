@@ -1,0 +1,25 @@
+{
+  "repository": "https://github.com/ParamThakkar123/simulusion",
+  "commit": "4637ad570797ac39bd4c539af3782eb2c3fad8e5",
+  "license": "MIT",
+  "license_copy": "sources/licenses/simulusion-MIT.txt",
+  "checkout_modified": false,
+  "reviewed_file_sha256": {
+    "LICENSE": "36ea72ef9a29eab8003fa5425a991302ccf42a70ac8ad167dd8a456d8866debc",
+    "demos/iris_demo.py": "e306430a8dd160587c2d43ac11de57ade400ace6c9f42bfebbc08a9d7b2db703",
+    "demos/README.md": "294a672d593b935f585252c2ee4867f5e0705515b63be85f4919ad6ffb20cebd",
+    "pyproject.toml": "d2372d47363f3a2b17245d513f79a0998214d3f81383cdd26ff0c31db158e0ce",
+    "simulusion/configs/iris_config.py": "79b8980eaa4bbb33d8663f8f79704b71a5ada3557b3217907f3c507a4bf56e1e",
+    "simulusion/configs/experiments/iris_small_gpu.yaml": "90ada1809791ed328f3163a18dd9fc6c279d9138909c7f6fb4b80c662ac3aa20",
+    "simulusion/training/train_iris.py": "f7834f5dc336d52ba462b0aa1f84a6a07720a1a3f73125295c392dd02503dae1",
+    "simulusion/memory/iris_memory.py": "ef7d938259d4cdc3c252ee3775f83d75ce12fd8f402f95f07fc3bd34b96cbfe0",
+    "simulusion/models/iris_agent.py": "27548b401c68106a776af32f91ceca32220972399536ff907b4b61ed1dd1ae08",
+    "simulusion/models/iris_transformer.py": "31db8fe3a5a7120ce9bef6f76d56d221a95af38dd2325fc07014fe3c9ad92636",
+    "simulusion/envs/ale_atari_env.py": "9ccbd6ecb99f467d94320aa622ee63e0c0f1639c2e7c71c4ec81ccb8702ab3b7"
+  },
+  "original_plan": {
+    "client_date": "2026-11-17",
+    "archived_path": "docs/reference/Pollux_Video_World_Models_Master_Plan_AR_v1.md",
+    "sha256": "8bc8097d735de49798b74848b9557ab222366698c1474b0347fac2869f78d733"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "label": "selected_D1_recipe_for_Phase3_planning",
+  "readiness": "GO_FOR_PHASE3_PLANNING",
+  "execution_allowed": false,
+  "requires_separate_phase3_authorization": true,
+  "approved_Phase3_training_budget_seconds": null,
+  "main_training_started": false,
+  "upstream_sha": "4637ad570797ac39bd4c539af3782eb2c3fad8e5",
+  "model": {
+    "vocab_size": 64,
+    "token_embedding_dim": 64,
+    "encoder_channels": 64,
+    "residual_blocks": 1,
+    "transformer_embed_dim": 64,
+    "transformer_layers": 2,
+    "transformer_heads": 4,
+    "context_transitions": 20,
+    "dropout": 0.1
+  },
+  "tokenizer": {
+    "adapter": "pollux.discrete_transfer.NativeDiscreteAdapter",
+    "loading": "torch.load map_location=cpu, weights_only=True; strict model state_dict load into native adapter",
+    "quality_selected_update": 768,
+    "quality_checkpoint_sha256": "d39f135f4886e39beeb5d086faac4f3414dd60042012fbeb5f9484e31d8c2fee",
+    "source_zip_sha256": "9806c39ac389477892b2287cd507b754040fa963b6972396980ee1101b94f037",
+    "config_path": "configs/d1_discrete_transfer.json",
+    "config_sha256": "434af2bac996d585a7476f8c711a35246586ffe73b2c07e9309276decca27068",
+    "centroids_sha256": "4d95ce583b263a96ce0ea3372f870c0fbe6b139c6224d5fcad442f92c448521a",
+    "normalization": {
+      "groups": 32,
+      "eps": 1e-06,
+      "affine": false,
+      "stages": 4
+    },
+    "quantizer": "pinned gradient VQ; effective beta1; revival disabled",
+    "encode": "encode_discrete or adapter.encode; native GroupNorm route",
+    "decode": "decode_discrete or adapter.decode; same tied trained codebook",
+    "spatial_tokens_per_frame": 16,
+    "vocabulary_size": 64,
+    "latent_width": 64,
+    "planned_Phase3_tokenizer_parameters_and_buffers_frozen": true,
+    "planned_Phase3_tokenizer_optimizer_updates": 0,
+    "legacy_VideoWorldModel_route_compatible": false
+  },
+  "dataset": {
+    "path": "artifacts/pong_offline_v2/dataset.npz",
+    "sha256": "1e92d977c292db13aba2f9c77074733bc89fe9e8aac24291f09be33eaf0c95be",
+    "manifest_sha256": "57c609fe3914aa68f7c686733c491aa827b479ffe643954b78646a7c03802f79",
+    "split_by": "episode family; overlapping held-out candidates excluded before freeze",
+    "preprocessing": "RGB -> cv2.INTER_AREA 64x64 -> CHW uint8 -> FP32 /255",
+    "locked_test_for_selection": false
+  },
+  "hardware": {
+    "world_size": 1,
+    "status": "measured_choice",
+    "precision": "FP32",
+    "amp": false
+  },
+  "planned_stage_order": [
+    "load_selected_frozen_tokenizer",
+    "build_versioned_train_validation_tokens",
+    "train_action_conditioned_causal_Transformer"
+  ],
+  "planned_Transformer_training_from_previous_plan": {
+    "max_updates": 4000,
+    "global_batch": 8,
+    "lr": 0.0001,
+    "optimizer": "AdamW; matrix-only 0.01 decay",
+    "loss": "token CE + sign-reward CE + termination CE",
+    "ae_parameters_and_buffers_frozen": true,
+    "validation_every_updates": 200
+  },
+  "training_schedule_status": "Retained planning reference only; separate Phase3 task and cap required before execution.",
+  "token_cache": {
+    "only_after_ae_freeze": true,
+    "identity": [
+      "dataset SHA",
+      "selected tokenizer checkpoint SHA",
+      "preprocessing",
+      "source SHA"
+    ],
+    "invalidate_if_tokenizer_changes": true,
+    "splits": [
+      "train",
+      "validation"
+    ]
+  },
+  "sampling": "uniform episode-safe windows; unique sample IDs within each global batch; explicit RNG state/cursor",
+  "observed_history_frames": 5,
+  "observed_history_actions": 4,
+  "future_actions": "external",
+  "reprime": "last 20 frames/19 actions before adding next transition, max position 355",
+  "gradient_clip": 10,
+  "scheduler": null,
+  "scaler": null,
+  "validation": {
+    "sample_ids_source": "dataset_manifest.validation_sample",
+    "checkpoint_selection_split": "validation",
+    "ae_selection": "Fixed accepted D1 update768; no new AE checkpoint selection in Phase3",
+    "tf_selection": "validation one-step token NLL; history-aware rollout is diagnostic",
+    "locked_test_access": "forbidden for tuning, loss, thresholds or checkpoint selection"
+  },
+  "persistence": {
+    "Gate_F": "PASS",
+    "actual_new_allocation_continued_updates": 2,
+    "proof_final_update": 770,
+    "proof_checkpoint_sha256": "796085f740498cd12d4782bfd0bd141d91318b599caa13732208560160880c7d",
+    "proof_checkpoint_is_quality_selected_tokenizer": false,
+    "external_input_output_hashes_verified": true,
+    "future_training_segments_authorized": false
+  },
+  "legacy_Main_config": {
+    "path": "configs/main_training.json",
+    "sha256": "447358306f25ffe435e05dfa94668e034b51dbba2c78f40f7db6a690c3921673",
+    "unchanged": true,
+    "execution_allowed": false,
+    "compatibility_note": "Legacy width16/AE-loss settings must not be enabled as the selected width64 native D1 route. Phase3 needs its explicit native-adapter config."
+  },
+  "research_question": "How does action faithfulness change across autoregressive rollout horizons under a constrained model and inference budget?"
+}

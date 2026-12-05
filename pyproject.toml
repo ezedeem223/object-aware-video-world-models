@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=78", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pollux-independent-video-world-model-study"
+version = "0.1.0"
+description = "Independent object-aware discrete video world-model research implementation"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Mohamad Sabbagh"}]
+license = "MIT"
+license-files = ["LICENSE", "NOTICE", "sources/licenses/simulusion-MIT.txt"]
+# Source/contract inspection is stdlib-only. This does not declare that the
+# neural runtime has no dependencies. See the historical environment records.
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ezedeem223/object-aware-video-world-models"
+Documentation = "https://github.com/ezedeem223/object-aware-video-world-models/blob/main/REPRODUCIBILITY.md"
+Issues = "https://github.com/ezedeem223/object-aware-video-world-models/issues"
+
+[tool.setuptools.packages.find]
+include = ["pollux", "pollux.*"]
+
+[tool.setuptools]
+include-package-data = false

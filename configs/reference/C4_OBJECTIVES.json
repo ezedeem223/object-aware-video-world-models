@@ -1,0 +1,45 @@
+{
+  "scope": "Existing C4 scientific settings, private source/owner/provider bindings omitted; no run authorization",
+  "architecture": "Unchanged C3/R4:937221 dynamics +1293254 codec",
+  "precision": "FP32",
+  "optimizer": {
+    "kind": "Original AdamW grouping/decay",
+    "lr": 3e-05,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "foreach": false,
+    "initial_moments": "EMPTY",
+    "clip": 10.0
+  },
+  "retained_updates": 8192,
+  "scheduled_continuation": 4096,
+  "global_batch": 4,
+  "rank_local_batch": 2,
+  "ordinary_microbatch": 1,
+  "ordinary_accumulations": 2,
+  "ordinary_dropout": 0.1,
+  "paired_dropout": 0.0,
+  "pair_events": 512,
+  "ordinary_object_terms": [
+    "ball",
+    "player",
+    "opponent"
+  ],
+  "base": "L_C3+.50*CE_ball+.50*CE_player+.50*CE_opponent",
+  "auxiliary": "rollCE+rollRGB+rollBall+.50rollPlayer+.50rollOpponent+2deltaBall+deltaPlayer+.50deltaOpponent+pairID+.50temporal",
+  "total": "base+2*auxiliary only every16th retained update",
+  "pairID": "One-nat independent per-arm hinges, equal three-object mean, source-only eligibility",
+  "temporal": "Signed consecutive generated RGB differences vs true source; j2..h, equal three-object mean",
+  "frozen_R4_input_gradients_enabled": true,
+  "full_BPTT": true,
+  "checkpoint_recomputation": false,
+  "same_two_outer_DDP_forwards": true,
+  "auxiliary_inside_second_forward": true,
+  "first_no_sync_encloses_forward_and_backward": true,
+  "find_unused_parameters": false,
+  "static_graph": false,
+  "report_scope": "All39 pairs auxiliary-supervised development TRAIN only; no held-out inference"
+}
